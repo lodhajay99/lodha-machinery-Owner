@@ -1,0 +1,23 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# env files
+.env*.local
+.env
+
+# vercel
+.vercel
+
+# local demo data
+/data
+*.tsbuildinfo
+next-env.d.ts
